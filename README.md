@@ -10,16 +10,12 @@
 ### 💡 About Me:
 I build fancy stuff!!! 😌
 -
-- 👨‍💻 **Portfolio:** [inventrio-syqa.vercel.app](https://inventrio-syqa.vercel.app/)
 - 📫 **How to reach me:** leshanieb@gmail.com
 
 ---
 
 ### 🌐 Connect with Me:
 <p align="center">
-  <a href="https://www.linkedin.com/in/leshanie-bogoda-arachchi-19a8b8216/" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="40" height="40"/>
-  </a>
   <a href="mailto:Leshanieb@gmail.com" target="_blank">
     <img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email" width="40" height="40"/>
   </a>
