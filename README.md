@@ -11,14 +11,6 @@
 
 ---
 
-### About
-
-- Software developer interested in building useful things.
-- Exploring web development and software engineering.
-- Currently learning, experimenting, and creating.
-
----
-
 ### Tech Stack
 
 <p align="center">
